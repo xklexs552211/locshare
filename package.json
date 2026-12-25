@@ -1,0 +1,13 @@
+{
+  "name": "locshare",
+  "version": "1.0.0",
+  "private": true,
+  "description": "家人好友之间的实时位置共享与轨迹查看（PWA + 零依赖 Node 服务端）",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
